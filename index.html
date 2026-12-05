@@ -1,0 +1,125 @@
+<!doctype html>
+<!-- Independent fictional portfolio demo. Research, not affiliations:
+Iva Creations (Anna Nagar): https://ivacreations.com/
+Separates garment examples from a sequenced design, studio measurement, stitching, and collection journey.
+FABLOON (T. Nagar): https://www.fabloonboutique.com/
+Separates alterations from new made-to-measure clothing and explains both references and guided remote measuring.
+JIS Boutique (Ambattur): https://jisboutique.com/products/stitching-service-only
+Lists lining, piping and finish as decisions to make before sending cloth. No prices, promises or real contact details reused.
+Design decision: convert these questions into a locally generated prep list; no measurements, uploads or appointments are collected.
+-->
+<html lang="en-IN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Fitting Ledger | Chennai tailoring website demo</title>
+<meta name="description" content="A fictional Chennai tailoring studio concept for blouse stitching and alterations, with a private fitting checklist preview."><meta name="robots" content="noindex,follow">
+<style>
+:root{color-scheme:light;--blue:#103854;--navy:#122e40;--mist:#e7eff2;--white:#fbfaf6;--rule:#8fa9b2;--ochre:#ecc05c;--font:system-ui,sans-serif;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}
+*{box-sizing:border-box} [hidden]{display:none!important}
+body{margin:0;background:var(--white);color:var(--navy);font:1rem/1.58 var(--font)}
+a{color:inherit;text-underline-offset:.24em}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+p,h1,h2,h3,figure{margin:0}
+h1,h2,h3{line-height:1.03}
+.wrap{width:min(100% - 2rem,73rem);margin:auto}
+.notice{background:var(--blue);color:white;text-align:center;padding:.4rem .65rem;font-size:.84rem}
+header{border-bottom:1px solid var(--rule)}
+nav{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.4rem 1.5rem;padding:.85rem 0}
+.brand{font-weight:850;font-size:1.12rem;text-decoration:none;letter-spacing:-.045em}
+.navitems{display:flex;gap:1.2rem;flex-wrap:wrap}
+.navitems a{font-size:.9rem;font-weight:650;text-decoration-thickness:1px}
+.brand,.navitems a{min-height:44px;display:inline-flex;align-items:center}
+.hero{background:var(--mist);overflow:hidden}
+.hero-inner{display:grid;grid-template-columns:1fr .86fr;gap:clamp(1.25rem,5vw,4rem);align-items:center;padding:clamp(2.15rem,6vw,5.5rem) 0}
+.place{font:600 .8rem/1.4 var(--mono);padding:0 0 .65rem}
+h1{font-size:clamp(3rem,7.5vw,6.7rem);letter-spacing:-.085em;max-width:8ch}
+.lede{max-width:40ch;margin:1rem 0 1.35rem}
+.cta,button{display:inline-flex;min-height:3rem;align-items:center;justify-content:center;gap:.5rem;padding:.5rem .85rem;border:1px solid var(--blue);background:var(--blue);color:white;font:700 .95rem var(--font);text-decoration:none;cursor:pointer}
+.cta:hover,button:hover{background:#285775}
+.cta:focus-visible,button:focus-visible{outline-color:var(--blue)}
+figure{background:#f7ead3;border:1px solid #93a5ac;padding:.4rem .75rem .65rem;position:relative;min-width:0;transform:rotate(-2deg)}
+figure svg{width:100%;height:auto;display:block}
+figcaption{text-align:right;font:.75rem/1.4 var(--mono)}
+.services{display:grid;grid-template-columns:.72fr 1.28fr;gap:1.25rem 3rem;padding:clamp(2.25rem,6vw,5rem) 0}
+h2{font-size:clamp(2rem,5vw,4rem);letter-spacing:-.075em}
+.services .intro{margin-top:.6rem;max-width:34ch}
+.service-list{list-style:none;margin:0;padding:0;border-top:2px solid var(--blue)}
+.service-list li{display:grid;grid-template-columns:9.4rem minmax(0,1fr);gap:.3rem 1.25rem;padding:.95rem 0;border-bottom:1px solid var(--rule)}
+.service-list h3{font-size:1.07rem;line-height:1.35}.service-list p{font-size:.93rem}
+.plan{background:#d5e4eb;padding:clamp(2.2rem,6vw,5rem) 0}
+.plan-inner{display:grid;grid-template-columns:1fr .83fr;gap:1.65rem 3rem;align-items:start}
+.plan h2{max-width:12ch}
+.plan p{max-width:48ch;margin-top:.65rem}
+fieldset{padding:0;border:none;margin:1.25rem 0 .75rem}
+legend{padding:0;margin-bottom:.38rem;font-weight:750}
+.choice{display:flex;align-items:center;gap:.62rem;min-height:44px;cursor:pointer}
+.choice input{margin:0;accent-color:var(--blue);width:1.2rem;height:1.2rem;flex:none}
+.choice input:focus-visible{outline-color:var(--blue)}
+.option{font-size:.93rem}
+small{font-size:.83rem}
+form>p{margin-top:.6rem}
+.tally{position:relative;padding:1.2rem;background:var(--white);border-left:6px solid var(--ochre);min-height:13rem}
+.tally h3{font-size:clamp(1.6rem,3vw,2rem);letter-spacing:-.055em}
+.tally ul{padding-left:1.15rem;margin-bottom:0}
+.tally li+li{margin-top:.5rem}
+.process{padding:clamp(2.25rem,6vw,5rem) 0}
+.process ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));list-style:none;padding:0;margin:1.4rem 0 0;gap:.85rem 2rem;counter-reset:step}
+.process li{counter-increment:step;border-top:2px solid var(--blue);padding-top:.7rem}
+.process li::before{content:"0" counter(step) " /";display:block;font:750 .8rem var(--mono);margin-bottom:.65rem}
+.process h3{font-size:1.17rem;margin-bottom:.45rem;letter-spacing:-.025em}
+footer{background:var(--blue);color:white;padding:.7rem 0}
+footer .wrap{display:flex;align-items:center;justify-content:space-between;gap:.5rem 2rem;flex-wrap:wrap}
+footer a{display:inline-flex;align-items:center;min-height:44px}
+.skip{position:absolute;top:.5rem;left:.5rem;background:#fff;color:var(--blue);padding:.55rem .7rem;transform:translateY(-200%);z-index:8}.skip:focus{transform:none}
+@media(max-width:45rem){.hero-inner,.services,.plan-inner{grid-template-columns:1fr}.hero figure{width:min(100%,28rem);justify-self:center;transform:none}.hero h1{font-size:clamp(3rem,13vw,5.4rem)}}
+@media(max-width:34rem){.process ol{grid-template-columns:1fr}.service-list li{grid-template-columns:1fr}.tally{min-height:0}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head><body><a class="skip" href="#main">Skip to content</a>
+<div class="notice">Fictional tailoring studio · Fitting planner only; no appointments</div>
+<header><nav class="wrap" aria-label="Main navigation"><a class="brand" href="#main">The Fitting Ledger</a><div class="navitems"><a href="#services">Services</a><a href="#planner">Plan a fitting</a><a href="#first-visit">First visit</a></div></nav></header>
+<main id="main"><section class="hero"><div class="wrap hero-inner"><div>
+<p class="place">Chennai, Tamil Nadu</p><h1>Fit comes before finish.</h1><p class="lede">A blouse cut for your saree, or an old favourite adjusted at the seams. Start with the piece you want to wear.</p><a class="cta" href="#planner">Build a fitting checklist <span aria-hidden="true">↓</span></a>
+</div><figure>
+<svg viewBox="0 0 510 415" role="img" aria-label="Original pattern drafting illustration showing blouse cut, seam, and margin">
+<defs><pattern id="small-grid" width="17" height="17" patternUnits="userSpaceOnUse"><path d="M0 17V0h17" fill="none" stroke="#cfae86" stroke-width="1"/></pattern></defs>
+<rect x="8" y="7" width="494" height="398" fill="url(#small-grid)" stroke="#8c6c51"/>
+<path d="M144 59 199 46Q247 132 295 47l62 16 59 78-52 39-37-38 3 170H175l5-167-40 37-52-42z" fill="#bed5dd" stroke="#143b56" stroke-width="4"/>
+<path d="M145 75l48-13q54 91 108 1l46 14 49 62-32 26-42-43-9 178H191l3-177-52 43-34-26z" fill="none" stroke="#143b56" stroke-width="2" stroke-dasharray="6 7"/>
+<path d="M220 311V201l22-42 24 42v110M246 123v187" fill="none" stroke="#143b56" stroke-width="2.1"/>
+<path d="M177 325v20m153-20v20M174 338h162m-156-5-5 5 5 5m145-10 5 5-5 5M83 116H59v49h27M428 82h31v78h-29" fill="none" stroke="#9b542d" stroke-width="2"/>
+<g fill="#183d56" font-family="monospace" font-size="13" font-weight="700"><text x="204" y="365">waist / cut line</text><text x="27" y="193">sleeve</text><text x="424" y="176">margin</text></g>
+<path d="M401 237q-50 35-14 71t75-5q18-25-6-53" fill="none" stroke="#ba672f" stroke-width="3"/>
+<path d="M390 280l72-58m-9-1 15-4-5 13" fill="none" stroke="#143b56" stroke-width="2"/>
+<path d="M68 342l60-48" fill="none" stroke="#ba672f" stroke-width="11" stroke-linecap="round"/><path d="m67 341-10 12 17-2" fill="#143b56"/>
+</svg><figcaption>Pattern sketch · Not a cutting guide</figcaption></figure></div></section>
+<section class="wrap services" id="services"><div><h2>What needs doing?</h2><p class="intro">A new blouse and a fit repair start with different questions.</p></div>
+<ul class="service-list"><li><h3>Everyday blouse</h3><p>Choose a neckline, sleeves and lining. Bring an existing blouse if you like the way it fits.</p></li><li><h3>Occasion blouse</h3><p>Start with the saree and the event date. Decide which areas get embroidery before the final cut.</p></li><li><h3>Alterations</h3><p>Show where the garment pulls, gaps or feels loose. How far it can be let out depends on the existing seam allowance.</p></li></ul></section>
+<section class="plan" id="planner"><div class="wrap plan-inner"><div>
+<h2>Pack for your fitting.</h2><p>Make a sample checklist for the work you need. There’s no name, phone number or sizing to enter.</p>
+<noscript><p>For new stitching, bring the saree, blouse fabric and a good-fitting blouse. For an alteration, bring the garment you want adjusted.</p></noscript>
+<form id="prep" hidden>
+<fieldset><legend>What are you bringing?</legend>
+<label class="choice"><input type="radio" name="job" value="new" checked>New blouse fabric</label>
+<label class="choice"><input type="radio" name="job" value="event">An occasion saree</label>
+<label class="choice"><input type="radio" name="job" value="alter">A blouse that needs adjusting</label>
+</fieldset>
+<label class="choice option"><input type="checkbox" name="reference">I have a reference blouse or photo</label>
+<button type="submit">Show my checklist</button><p><small>Your choices stay in this tab. Nothing is booked or sent.</small></p>
+</form></div>
+<div class="tally" id="plan-preview" aria-live="polite"><h3>Fitting checklist</h3><p>Pick a garment, then show your checklist. For real measurements, work with your tailor in person.</p></div></div></section>
+<section class="wrap process" id="first-visit"><h2>At a first fitting</h2>
+<ol><li><h3>Show the garment</h3><p>Explain how you want it to sit. If it’s for a ceremony, say when you need it.</p></li><li><h3>Check before cutting</h3><p>Agree on the neckline, sleeve length and lining. For alterations, inspect the seams first.</p></li><li><h3>Try and collect</h3><p>Move your arms and sit down in the garment to check comfort before taking it home.</p></li></ol></section>
+</main><footer><div class="wrap"><p>The Fitting Ledger · Fictional tailoring concept.</p><a href="https://vk64.vercel.app/work">Back to Kaleeswaran V’s portfolio</a></div></footer>
+<script>
+const form=document.querySelector('#prep'),preview=document.querySelector('#plan-preview'); form.hidden=false;
+const lists={
+new:['Blouse fabric and the saree it goes with.','A clear idea of neckline, sleeve length and whether you want lining.','Ask how much seam allowance can be left for future adjustments.'],
+event:['Your saree, blouse fabric and any jewellery that sits against the neckline.','The event date and a spare day for a trial fitting, if possible.','Agree where you want embroidery before the fabric is cut.'],
+alter:['The blouse you want repaired or refitted.','Point out where it pulls, gaps or restricts movement.','Ask the tailor to check the inside seam allowance before promising a larger fit.']
+};
+form.addEventListener('submit',e=>{e.preventDefault();const data=new FormData(form), job=data.get('job'), items=[...(lists[job]||lists.new)];
+if(data.get('reference'))items.push('Bring the reference blouse or save the photo so you can show it at the fitting.');
+const heading=document.createElement('h3');heading.textContent='Your sample checklist';const ul=document.createElement('ul');
+items.forEach(item=>{const li=document.createElement('li');li.textContent=item;ul.append(li)});preview.replaceChildren(heading,ul);});
+</script></body></html>
